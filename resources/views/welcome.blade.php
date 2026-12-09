@@ -124,10 +124,10 @@
                 <div class="ca-card p-4 p-md-5 text-center border-primary">
                     <span class="badge bg-primary mb-2">All-Inclusive Firm License</span>
                     <h2 class="h3 fw-bold mb-1" style="color: #1e3a5f;">Uptoware Audit Complete</h2>
-                    <div class="display-5 fw-bold text-primary my-3">₹25,000 <span class="fs-6 fw-normal text-muted">/ one-time setup</span></div>
                     <p class="small text-muted mb-4">Unlimited clients, staff logins, Client Portal, WhatsApp &amp; SMTP automation, Razorpay UPI links, Tally exports, and pure-PHP backups.</p>
+                    <p class="text-muted mb-3">Contact us for pricing</p>
                     <div class="d-flex justify-content-center gap-2">
-                        <a href="{{ route('login') }}" class="btn btn-primary px-4">Try Live Demo</a>
+                        <a href="mailto:info@uptoware.com" class="btn btn-outline-primary px-4">Contact Us</a>
                         <a href="{{ route('login') }}" class="btn btn-outline-secondary px-4">Sign In</a>
                     </div>
                 </div>
